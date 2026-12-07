@@ -1,0 +1,11 @@
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav li:hover {
+    background-color: yellow;   
+}
